@@ -65,7 +65,7 @@ export const timeline: { fullTime: TimelineItem[]; side: TimelineItem[] } = {
   ],
   side: [
     { dates: 'May 2026 – Dec 2026', role: 'Media Buyer', company: 'MEC Academy', type: 'Part-time', href: 'work/mec-academy' },
-    { dates: 'Dec 2025 – Present', role: 'Senior Social Media Specialist', company: 'Big O Solutions', type: 'Freelance', href: 'work/big-o' },
+    { dates: 'Dec 2025 – Dec 2026', role: 'Senior Social Media Specialist', company: 'Big O Solutions', type: 'Freelance', href: 'work/big-o' },
     { dates: 'Sep 2024 – Feb 2025', role: 'Social Media Specialist', company: 'Space Minders Software', type: 'Freelance', href: 'work/b2b-tech-content' },
     { dates: 'Jul 2024', role: 'Product Content Creator', company: 'AppLogica Middle East', type: 'Freelance', href: 'work/b2b-tech-content' },
     { dates: 'Feb 2023 – Aug 2023', role: 'Content Creator', company: 'Learn It', type: 'Part-time', note: 'Content for programming and networking courses' },

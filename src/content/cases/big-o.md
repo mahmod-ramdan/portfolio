@@ -3,7 +3,7 @@ company: Big O Solutions
 companyUrl: https://www.facebook.com/BIGOsolutionss
 role: Senior Social Media Specialist
 type: Freelance
-dates: Dec 2025 – Present
+dates: Dec 2025 – Dec 2026
 industry: [EdTech]
 stages: [content, media, analysis]
 tier: work
